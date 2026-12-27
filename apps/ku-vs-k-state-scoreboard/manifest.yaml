@@ -1,0 +1,33 @@
+gdn: 1
+id: ku-vs-k-state-scoreboard
+version: 0.1.0
+name: "KU vs K-State Scoreboard"
+author: "your-name"
+description: A new Glance app.
+category: Sports
+entry: app.star
+width: 128
+height: 32
+refresh: 300
+pages: [main]
+inputs:
+  - key: setting1
+    type: string
+    app_input_type: free-text
+    label: "KU Score"
+    default: ""
+  - key: setting2
+    type: string
+    app_input_type: free-text
+    label: "K-State Score"
+    default: ""
+  - key: setting3
+    type: string
+    app_input_type: free-text
+    label: "Game Clock"
+    default: "20:00"
+  - key: setting4
+    type: string
+    app_input_type: free-text
+    label: "Period"
+    default: "1ST HALF"
